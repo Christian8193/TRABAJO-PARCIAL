@@ -5,7 +5,7 @@ class Bicicleta : public Vehiculo {
 public:
     Bicicleta(int x, int y) : Vehiculo(x, y, 0, 9, 2, ConsoleColor::Cyan) {
         if (x == 0) {
-            dy = 1 + rand() % 2;    
+            dx = 1 + rand() % 2;    
         }
         else {
             dx = -(1 + rand() % 2); 
