@@ -5,10 +5,10 @@ class Bicicleta : public Vehiculo {
 public:
     Bicicleta(int x, int y) : Vehiculo(x, y, 0, 9, 2, ConsoleColor::Cyan) {
         if (x == 0) {
-            dx = 1 + rand() % 2;    // aparece a la izquierda → se mueve a la derecha (velocidad 1 o 2)
+            dy = 1 + rand() % 2;    
         }
         else {
-            dx = -(1 + rand() % 2); // aparece a la derecha → se mueve a la izquierda (velocidad -1 o -2)
+            dx = -(1 + rand() % 2); 
         }
     }
 
